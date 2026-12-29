@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="55%" stop-color="#0f1024"/>
+      <stop offset="100%" stop-color="#070712"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="accentSoft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e223d"/>
+      <stop offset="100%" stop-color="#0d1022"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d8b4a0"/>
+      <stop offset="100%" stop-color="#b98d76"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b1c2e"/>
+      <stop offset="100%" stop-color="#090a14"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="circleClip">
+      <circle cx="300" cy="300" r="298"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#circleClip)">
+    <rect width="600" height="600" fill="url(#bg)"/>
+
+    <!-- Ambient rim light orbs -->
+    <circle cx="145" cy="180" r="140" fill="#8b5cf6" opacity="0.22" filter="url(#glow)"/>
+    <circle cx="465" cy="220" r="150" fill="#3b82f6" opacity="0.20" filter="url(#glow)"/>
+    <circle cx="300" cy="520" r="180" fill="#6366f1" opacity="0.16" filter="url(#glow)"/>
+
+    <!-- Subtle geometric grid -->
+    <g stroke="#a5b4fc" stroke-opacity="0.06" stroke-width="1">
+      <path d="M0 150H600M0 300H600M0 450H600"/>
+      <path d="M150 0V600M300 0V600M450 0V600"/>
+    </g>
+
+    <!-- Stylized minimalist developer portrait silhouette placeholder -->
+    <!-- Shoulders / Hoodie -->
+    <path d="M110 610 C118 475 182 422 252 406 L348 406 C418 422 482 475 490 610 Z" fill="url(#shirt)"/>
+    <!-- Rim light on shoulders -->
+    <path d="M116 610 C124 480 185 426 254 410" fill="none" stroke="#a78bfa" stroke-width="3" stroke-opacity="0.55"/>
+    <path d="M484 610 C476 480 415 426 346 410" fill="none" stroke="#38bdf8" stroke-width="3" stroke-opacity="0.55"/>
+
+    <!-- Hoodie collar & drawstrings -->
+    <path d="M236 408 Q300 462 364 408 L348 400 Q300 434 252 400 Z" fill="#252949"/>
+    <path d="M276 440 L270 520" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+    <path d="M324 440 L330 510" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Neck -->
+    <rect x="268" y="346" width="64" height="72" rx="22" fill="url(#skin)"/>
+    <path d="M268 358 Q300 384 332 358 L332 372 Q300 398 268 372 Z" fill="#7c5340" opacity="0.28"/>
+
+    <!-- Ears -->
+    <ellipse cx="226" cy="264" rx="14" ry="22" fill="#c79e88"/>
+    <ellipse cx="374" cy="264" rx="14" ry="22" fill="#c79e88"/>
+
+    <!-- Head -->
+    <path d="M226 240 C226 176 258 148 300 148 C342 148 374 176 374 240 C374 304 344 358 300 358 C256 358 226 304 226 240 Z" fill="url(#skin)"/>
+
+    <!-- Hair -->
+    <path d="M220 242 C214 176 248 124 306 124 C362 124 388 172 380 242 C370 206 354 188 332 184 C306 196 270 198 242 190 C230 202 225 220 220 242 Z" fill="url(#hair)"/>
+    <path d="M234 174 C258 140 318 134 358 164" fill="none" stroke="#8b5cf6" stroke-width="2.5" stroke-opacity="0.45" stroke-linecap="round"/>
+
+    <!-- Glasses (modern minimal dev look) -->
+    <g fill="#0f172a" fill-opacity="0.18" stroke="url(#accent)" stroke-width="4.5">
+      <rect x="242" y="236" width="50" height="32" rx="10"/>
+      <rect x="308" y="236" width="50" height="32" rx="10"/>
+      <path d="M292 250 H308" stroke-linecap="round"/>
+      <path d="M242 248 L228 245" stroke-width="3.5" stroke-linecap="round"/>
+      <path d="M358 248 L372 245" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <!-- Lens glint -->
+    <path d="M252 246 L264 258" stroke="#e2e8f0" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round"/>
+    <path d="M318 246 L330 258" stroke="#e2e8f0" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round"/>
+
+    <!-- Subtle confident smile -->
+    <path d="M282 308 Q300 322 318 308" fill="none" stroke="#6f4634" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Eyebrows -->
+    <path d="M248 224 Q266 218 286 224" fill="none" stroke="#1b1c2e" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M314 224 Q334 218 352 224" fill="none" stroke="#1b1c2e" stroke-width="4.5" stroke-linecap="round"/>
+
+    <!-- Subtle badge indicating editable placeholder -->
+    <g transform="translate(200, 526)">
+      <rect width="200" height="34" rx="17" fill="#0b0c1c" fill-opacity="0.72" stroke="url(#accentSoft)" stroke-width="1.2"/>
+      <text x="100" y="22" text-anchor="middle" fill="#cbd5e1" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" letter-spacing="0.4">Replace with your photo</text>
+    </g>
+  </g>
+</svg>
